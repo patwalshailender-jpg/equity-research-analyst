@@ -1,0 +1,9 @@
+{
+  "name": "equity-research-analyst",
+  "displayName": "Equity Research Analyst",
+  "version": "1.0.0",
+  "description": "Drafts a six-part, evidence-based research note on a listed company covering fundamentals, management, valuation, technicals, risks and a verdict. For research support only, not investment advice.",
+  "author": { "name": "Shailender Patwal" },
+  "license": "MIT",
+  "keywords": ["equity-research", "fundamental-analysis", "valuation", "annual-report", "earnings-call", "finance"]
+}
