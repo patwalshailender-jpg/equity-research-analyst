@@ -1,9 +1,23 @@
 {
   "name": "equity-research-analyst",
   "displayName": "Equity Research Analyst",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Drafts a six-part, evidence-based research note on a listed company covering fundamentals, management, valuation, technicals, risks and a verdict. For research support only, not investment advice.",
-  "author": { "name": "Shailender Patwal" },
+  "author": {
+    "name": "Shailender Patwal"
+  },
   "license": "MIT",
-  "keywords": ["equity-research", "fundamental-analysis", "valuation", "annual-report", "earnings-call", "finance"]
+  "keywords": [
+    "equity-research",
+    "fundamental-analysis",
+    "valuation",
+    "annual-report",
+    "earnings-call",
+    "finance"
+  ],
+  "repository": "https://github.com/patwalshailender-jpg/equity-research-analyst",
+  "homepage": "https://github.com/patwalshailender-jpg/equity-research-analyst",
+  "supportUrl": "https://github.com/patwalshailender-jpg/equity-research-analyst/issues",
+  "privacyPolicyUrl": "https://github.com/patwalshailender-jpg/equity-research-analyst/blob/main/PRIVACY.md",
+  "icon": ".claude-plugin/icon.png"
 }

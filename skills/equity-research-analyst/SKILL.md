@@ -26,14 +26,14 @@ State this inventory briefly to yourself (not necessarily to the user) before st
 
 ### Step 2 — Extract real data from each document (don't guess)
 
-- **PDFs (annual report, concall transcript):** Read the file-reading and pdf-reading skills' guidance if you haven't already, and extract actual text — don't summarize from the filename or a partial skim. For the annual report, pull the financial statements, notes to accounts, auditor's report/qualifications, related-party transactions, and MD&A/management discussion sections specifically. For the concall, extract management's actual statements on guidance, growth drivers, and capex/expansion plans, quarter by quarter if multiple transcripts are provided.
-- **Excel/Screener exports:** Read the actual workbook with the xlsx skill's approach (pandas, not a visual guess). Pull the multi-year P&L, balance sheet, cash flow, and ratio history rows. Compute trends yourself in Python — don't eyeball them.
+- **PDFs (annual report, concall transcript):** Use any available PDF-reading tools or guidance and extract actual text — don't summarize from the filename or a partial skim. For the annual report, pull the financial statements, notes to accounts, auditor's report/qualifications, related-party transactions, and MD&A/management discussion sections specifically. For the concall, extract management's actual statements on guidance, growth drivers, and capex/expansion plans, quarter by quarter if multiple transcripts are provided.
+- **Excel/Screener exports:** Read the actual workbook with a spreadsheet library (for example pandas), not a visual guess. Pull the multi-year P&L, balance sheet, cash flow, and ratio history rows. Compute trends yourself in Python — don't eyeball them.
 - **Chart screenshots:** View the image directly and read price action, moving averages, and volume bars from it. Any support/resistance level, trendline, or pattern you call out from a screenshot is a **rough visual estimate** — label it as such (e.g., "~₹1,240 support, read off the chart") rather than presenting it as a precise figure.
 - **Web search:** Always search for (a) the current market price, (b) news from the last 1–3 months, and (c) anything relevant not covered in the uploaded documents (peer valuations, sector developments, promoter/insider activity, credit rating actions). Do this even if documents are rich — the documents are historical, the market isn't. Cite what you find inline (source name, not a raw URL dump).
 
 ### Step 3 — Do the arithmetic in Python, not in your head
 
-Per standing instructions, every ratio, growth rate, or margin calculation must be run in Python (bash_tool) and the result checked before it appears in the report — no mental-math figures in a financial document. At minimum, compute:
+Run every ratio, growth rate, and margin calculation in code (for example Python) and check the result before it appears in the report — no mental-math figures in a financial document. If code execution is unavailable, say so and show the working. At minimum, compute:
 - Revenue and PAT CAGR (3-yr and 5-yr, if data allows)
 - Gross/EBITDA/PAT margin trend, year by year
 - Operating cash flow vs. reported PAT (OCF/PAT ratio, each of the last 3–5 years)
@@ -51,9 +51,11 @@ Use the structure in "Report structure" below. Write plainly. Every sentence tha
 ### Step 5 — Deliver two outputs every time
 
 1. **A short summary in chat** — not the full report restated. Roughly: one line per section (six lines) plus the verdict block (Buy/Hold/Avoid, conviction score, buy-below price, one-line summary). Keep it scannable — this is not a place to re-paste the Word report.
-2. **A full Word report** using the docx skill (read `/mnt/skills/public/docx/SKILL.md` before building it) with all six sections written out in full, saved to `/mnt/user-data/outputs/` and shared via `present_files`. Follow the docx skill's guidance on structure, headings, and tables — use real tables for the financial data (margins, ratios, multi-year trends), not prose paragraphs of numbers.
+2. **A full Word report** with all six sections written out in full, built with the available document tools or docx skill and shared with the user. If Word files cannot be created, provide the full report in chat and say so. Follow the document tool's guidance on structure, headings, and tables — use real tables for the financial data (margins, ratios, multi-year trends), not prose paragraphs of numbers.
 
 Don't produce the Word report only — the chat summary is required even when a file is generated, and vice versa.
+
+Both outputs must carry this notice: "AI-generated draft for research support and education only. Not investment advice. Verify the data and consult a licensed adviser before making any investment decision." The user makes the decision; never place or arrange a trade.
 
 ## Report structure
 
