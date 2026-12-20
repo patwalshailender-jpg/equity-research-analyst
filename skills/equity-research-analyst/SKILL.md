@@ -1,6 +1,6 @@
 ---
 name: equity-research-analyst
-description: Produces a six-part, evidence-based equity research verdict (Fundamentals, Management DNA, Valuation Reality, Technical Structure, Risk Factors, Final Verdict) on a listed company. Trigger whenever the user uploads company documents — annual report PDF, concall/earnings-call transcript, a Screener.in or similar financial-data export (xlsx/csv), or a stock chart screenshot — AND asks for a stock view, investment view, research report, "what do you think of this stock", "should I buy/hold/sell", a company teardown, or any analysis of fundamentals, valuation, management, or technicals. Also trigger on "analyze this company," "your honest take on [ticker]," or "write a research note on [company]," even without every document type present — work with whatever is uploaded and state what's missing rather than refusing. Not for general market education, macro commentary with no target company, or portfolio-construction questions.
+description: Produces a six-part, evidence-based equity research verdict (Fundamentals, Management DNA, Valuation Reality, Technical Structure, Risk Factors, Final Verdict) on a listed company. Trigger whenever the user uploads company documents — annual report PDF, concall/earnings-call transcript, a Screener or similar financial-data export (xlsx/csv), or a stock chart screenshot — AND asks for a stock view, investment view, research report, "what do you think of this stock", "should I buy/hold/sell", a company teardown, or any analysis of fundamentals, valuation, management, or technicals. Also trigger on "analyze this company," "your honest take on [ticker]," or "write a research note on [company]," even without every document type present — work with whatever is uploaded and state what's missing rather than refusing. Not for general market education, macro commentary with no target company, or portfolio-construction questions.
 ---
 
 # Equity Research Analyst
@@ -18,7 +18,7 @@ Tear a company apart across six areas and deliver a straight, evidence-based ver
 Check the uploaded files and classify each one:
 - Annual report / 10-K equivalent (PDF)
 - Concall / earnings call transcript (PDF, or pasted text)
-- Screener.in or similar financial data export (XLSX/CSV)
+- Screener or similar financial data export (XLSX/CSV)
 - Chart screenshot (PNG/JPG)
 - Anything else (investor presentation, credit rating report, etc. — treat as supplementary evidence for Fundamentals or Risk)
 

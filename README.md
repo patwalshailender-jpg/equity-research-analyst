@@ -11,7 +11,7 @@ It works through six areas:
 5. Risk Factors
 6. Final Verdict (Buy / Hold / Avoid, conviction score and attractive price)
 
-Useful inputs include an annual report, earnings call transcripts, a Screener.in or similar data export, and a chart screenshot. Missing documents are listed as gaps.
+Useful inputs include an annual report, earnings call transcripts, a Screener or similar data export, and a chart screenshot. Missing documents are listed as gaps.
 
 ## Example prompts
 > Analyse this company using the attached annual report and financial data export.
@@ -29,7 +29,7 @@ This plugin contains one skill (instructions and a Markdown checklist). It inclu
 ## Disclaimer
 Outputs are **AI-generated drafts for research support and education only**. They are not investment advice, a research report issued by a registered research analyst, or a solicitation to buy or sell any security. Verify all data and consult a licensed adviser before making investment decisions. Users are responsible for complying with the securities laws that apply to them.
 
-Not affiliated with or endorsed by Screener.in or Anthropic.
+Not affiliated with or endorsed by Screener or Anthropic.
 
 ## Troubleshooting
 - If the skill does not start, ask Claude to use it by name.
